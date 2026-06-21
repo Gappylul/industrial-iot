@@ -1,0 +1,11 @@
+[Unit]
+Description=Telemetry Receiver Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/gappi/telemetry/receiver.py
+Restart=always
+User=gappi
+
+[Install]
+WantedBy=multi-user.target
